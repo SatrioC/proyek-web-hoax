@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berita &amp; Fakta - CekFakta</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="header">
+        <a href="index.html" class="logo">CekFakta</a>
+        <ul class="nav-menu">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="berita.html" class="active">Berita &amp; Fakta</a></li>
+            <li><a href="cara-mengenali.html">Cara Mengenali</a></li>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+            <li><a href="kontak.html" class="nav-cta">Lapor Hoax</a></li>
+        </ul>
+    </div>
+
+    <div class="container">
+        <h1 class="section-title">Arsip Cek Fakta &amp; Klarifikasi Berita</h1>
+        <p>Kumpulan hasil verifikasi dan penelusuran fakta terhadap kabar yang ramai diperbincangkan publik.</p>
+
+        <input type="text" id="inputCari" class="input-cari" onkeyup="cariBerita()" placeholder="Cari judul berita, kata kunci, atau kategori...">
+
+        <div class="berita-list" id="daftarBerita">
+            <div class="berita-row">
+                <img src="images/berita1.jpg" alt="Pendaftaran Bansos Tunai Telegram">
+                <div class="berita-info">
+                    <h2>Pendaftaran Bantuan Sosial Tunai Rp 2,3 Juta Melalui Link Telegram</h2>
+                    <div class="kategori">Finansial &amp; Bansos</div>
+                    <small><span class="hoax">HOAX</span> 28 Agustus 2026 &bull; Sumber: Kemensos RI &amp; Kominfo</small>
+                    <p>Beredar pesan di WhatsApp mengklaim Kemensos membagikan bantuan tunai melalui link Telegram. <strong>Klarifikasi:</strong> Kemensos menegaskan pendaftaran bansos tidak pernah melalui aplikasi Telegram. Informasi resmi hanya di situs <em>cekbansos.kemensos.go.id</em>.</p>
+                </div>
+            </div>
+
+            <div class="berita-row">
+                <img src="images/berita2.jpg" alt="Panduan Vaksinasi Kemenkes">
+                <div class="berita-info">
+                    <h2>WHO dan Kemenkes Terbitkan Panduan Vaksinasi Penguat Musim Pancaroba</h2>
+                    <div class="kategori">Kesehatan</div>
+                    <small><span class="fakta">FAKTA</span> 25 Agustus 2026 &bull; Sumber: Kementerian Kesehatan RI</small>
+                    <p>Kemenkes bersama badan kesehatan dunia merilis rekomendasi imunisasi flu bagi kelompok rentan. <strong>Klarifikasi:</strong> Surat edaran resmi Kemenkes No. HK.02.02/2026 membenarkan adanya panduan vaksinasi ini demi menjaga kekebalan lansia dan anak-anak.</p>
+                </div>
+            </div>
+
+            <div class="berita-row">
+                <img src="images/berita3.jpg" alt="Rebusan Bawang Putih dan Garam">
+                <div class="berita-info">
+                    <h2>Minum Air Rebusan Bawang Putih dan Garam Sembuhkan Infeksi Paru</h2>
+                    <div class="kategori">Kesehatan</div>
+                    <small><span class="hoax">HOAX</span> 19 Agustus 2026 &bull; Sumber: Ikatan Dokter Indonesia (IDI)</small>
+                    <p>Unggahan viral di TikTok mengeklaim campuran bawang putih dan garam membunuh semua bakteri paru-paru dalam 24 jam. <strong>Klarifikasi:</strong> Dokter spesialis paru menegaskan tidak ada bukti ilmiah untuk klaim tersebut, dan kadar garam tinggi berisiko bagi penderita hipertensi.</p>
+                </div>
+            </div>
+
+            <div class="berita-row">
+                <img src="images/berita4.jpg" alt="Pembuatan Paspor Gratis">
+                <div class="berita-info">
+                    <h2>Pemerintah Gratiskan Biaya Pembuatan Paspor Selama Sebulan Penuh</h2>
+                    <div class="kategori">Kebijakan Publik</div>
+                    <small><span class="hoax">HOAX</span> 15 Agustus 2026 &bull; Sumber: Ditjen Imigrasi Kemenkumham</small>
+                    <p>Postingan Facebook mengabarkan penerbitan paspor elektronik reguler bebas biaya menyambut hari kemerdekaan. <strong>Klarifikasi:</strong> Ditjen Imigrasi memastikan tarif PNBP paspor tetap berlaku sesuai regulasi resmi dan tidak ada program paspor gratis.</p>
+                </div>
+            </div>
+
+            <div class="berita-row">
+                <img src="images/berita5.jpg" alt="Radar Satelit BMKG">
+                <div class="berita-info">
+                    <h2>BMKG Luncurkan Fitur Peringatan Dini Cuaca Ekstrem Berbasis Satelit</h2>
+                    <div class="kategori">Sains &amp; Lingkungan</div>
+                    <small><span class="fakta">FAKTA</span> 10 Agustus 2026 &bull; Sumber: BMKG Indonesia</small>
+                    <p>BMKG memperbarui aplikasi resminya dengan deteksi potensi banjir kilat hingga level kecamatan. <strong>Klarifikasi:</strong> Kabar ini valid. Aplikasi Info BMKG terbaru kini memiliki notifikasi geolokasi cuaca real-time yang bisa diunduh gratis.</p>
+                </div>
+            </div>
+
+            <div class="berita-row">
+                <img src="images/berita6.jpg" alt="Struk Belanja Kasir Minimarket">
+                <div class="berita-info">
+                    <h2>Struk Belanja Minimarket Mengandung Zat Berbahaya Pemicu Kanker</h2>
+                    <div class="kategori">Kesehatan</div>
+                    <small><span class="hoax">HOAX</span> 03 Agustus 2026 &bull; Sumber: BPOM RI</small>
+                    <p>Beredar kabar memegang kertas struk kasir menyebabkan zat kimia langsung meresap ke darah dan memicu penyakit kanker. <strong>Klarifikasi:</strong> BPOM RI menegaskan paparan kertas struk sehari-hari berada jauh di bawah batas toksisitas berbahaya bagi manusia.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 CekFakta Indonesia - Tugas Pemrograman Web 1</p>
+    </div>
+
+    <script src="js/cari-berita.js"></script>
+</body>
+</html>

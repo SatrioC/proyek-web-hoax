@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak &amp; Lapor Hoax - CekFakta</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="header">
+        <a href="index.html" class="logo">CekFakta</a>
+        <ul class="nav-menu">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="berita.html">Berita &amp; Fakta</a></li>
+            <li><a href="cara-mengenali.html">Cara Mengenali</a></li>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+            <li><a href="kontak.html" class="nav-cta active">Lapor Hoax</a></li>
+        </ul>
+    </div>
+
+    <div class="container">
+        <h1 class="section-title">Formulir Laporan &amp; Kontak Aduan</h1>
+        <p>Temukan pesan mencurigakan di media sosial atau WhatsApp? Laporkan kepada kami untuk kami telusuri kebenarannya.</p>
+
+        <div class="form-box">
+            <form id="formLapor">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" class="form-control" placeholder="Masukkan nama Anda">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Alamat Email</label>
+                    <input type="email" id="email" class="form-control" placeholder="contoh: nama@gmail.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="kategori">Kategori Informasi</label>
+                    <select id="kategori" class="form-control">
+                        <option value="">-- Pilih Kategori --</option>
+                        <option value="Kesehatan">Kesehatan &amp; Pengobatan</option>
+                        <option value="Bansos">Bantuan Sosial &amp; Hadiah Uang</option>
+                        <option value="Politik">Politik &amp; Kebijakan Publik</option>
+                        <option value="Teknologi">Teknologi &amp; Lingkungan</option>
+                        <option value="Lainnya">Lainnya</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="tautan">Tautan / Sumber Kabar (Opsional)</label>
+                    <input type="text" id="tautan" class="form-control" placeholder="Contoh: https://... atau nama grup WhatsApp">
+                </div>
+
+                <div class="form-group">
+                    <label for="pesan">Isi Kabar atau Pesan Hoax</label>
+                    <textarea id="pesan" class="form-control" placeholder="Tuliskan narasi pesan atau klaim yang ingin diverifikasi..."></textarea>
+                </div>
+
+                <button type="button" class="btn btn-full" onclick="kirimLaporan()">Kirim Laporan</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 CekFakta Indonesia - Tugas Pemrograman Web 1</p>
+    </div>
+
+    <script src="js/lapor.js"></script>
+</body>
+</html>

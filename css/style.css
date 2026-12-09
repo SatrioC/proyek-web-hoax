@@ -1,0 +1,280 @@
+/* 1. PENGATURAN DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+    line-height: 1.6;
+}
+
+p {
+    font-size: 14px;
+    color: #555555;
+    margin-bottom: 10px;
+}
+
+/* 2. HEADER & MENU */
+.header {
+    background-color: #8b0000;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+.nav-menu a:hover, .nav-menu a.active {
+    background-color: #600000;
+}
+
+.nav-menu a.nav-cta {
+    background-color: white;
+    color: #8b0000;
+}
+
+/* 3. KONTAINER & KOTAK */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 25px auto;
+}
+
+.hero, .card, .berita-list, .video-box, .form-box {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.hero {
+    border-left: 6px solid #8b0000;
+}
+
+.hero h1 {
+    font-size: 24px;
+    color: #8b0000;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    font-size: 20px;
+    margin: 25px 0 15px;
+    border-bottom: 2px solid #8b0000;
+    padding-bottom: 5px;
+}
+
+/* 4. TOMBOL */
+.btn, .btn-abu {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn {
+    background-color: #8b0000;
+    color: white;
+}
+
+.btn-abu {
+    background-color: #e0e0e0;
+    color: #333333;
+}
+
+.btn-full {
+    width: 100%;
+    padding: 10px;
+}
+
+/* 5. DAFTAR BERITA */
+.berita-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.berita-row:last-child {
+    border-bottom: none;
+}
+
+.berita-row img {
+    width: 240px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.berita-info {
+    flex: 1;
+    min-width: 250px;
+}
+
+.berita-info h2 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.kategori {
+    color: #c00000;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+small {
+    display: block;
+    color: #777777;
+    margin-bottom: 8px;
+}
+
+.hoax, .fakta {
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-right: 6px;
+}
+
+.hoax {
+    background-color: #ffe5e5;
+    color: #c00000;
+}
+
+.fakta {
+    background-color: #e5ffe8;
+    color: #0b7a28;
+}
+
+/* 6. KARTU 3 KOLOM & VIDEO */
+.card-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    min-width: 250px;
+}
+
+.card h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.list-misi {
+    margin-left: 20px;
+    font-size: 14px;
+    color: #555555;
+}
+
+.video-box {
+    text-align: center;
+}
+
+.video-box video {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 6px;
+}
+
+/* 7. FORM, PENCARIAN & TABEL */
+.form-box {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.form-control, .input-cari {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+
+.input-cari {
+    margin-bottom: 15px;
+}
+
+textarea.form-control {
+    height: 120px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin: 15px 0;
+}
+
+table th, table td {
+    border: 1px solid #dddddd;
+    padding: 10px;
+    text-align: left;
+    font-size: 14px;
+}
+
+table th {
+    background-color: #f2f2f2;
+}
+
+/* 8. FOOTER */
+.footer {
+    background-color: #222222;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 30px;
+}
+
+.footer p {
+    color: #cccccc;
+    font-size: 13px;
+    margin: 0;
+}
